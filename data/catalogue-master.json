@@ -1,0 +1,2252 @@
+[
+  {
+    "draft_id": "BKM-STG-0001",
+    "product_id": "almonds",
+    "name": "ALMONDS REGULAR",
+    "source_ids": [
+      "EXCEL-001"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0002",
+    "product_id": "almonds",
+    "name": "ALMONDS BIG",
+    "source_ids": [
+      "EXCEL-002"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0003",
+    "product_id": "p003",
+    "name": "ROASTED ALMOND SMALL",
+    "source_ids": [
+      "EXCEL-003"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0004",
+    "product_id": "p004",
+    "name": "ROASTED ALMOND BIG",
+    "source_ids": [
+      "EXCEL-004"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0005",
+    "product_id": "cashews",
+    "name": "CASHEW NUT W 320",
+    "source_ids": [
+      "EXCEL-005"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0006",
+    "product_id": "cashews",
+    "name": "CASHEW NUT W 240",
+    "source_ids": [
+      "EXCEL-006"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0007",
+    "product_id": "cashews",
+    "name": "CASHEW NUT W 210",
+    "source_ids": [
+      "EXCEL-007"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0008",
+    "product_id": "cashews",
+    "name": "CASHEW NUT W 180",
+    "source_ids": [
+      "EXCEL-008"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0009",
+    "product_id": "p009",
+    "name": "ROASTED CASHEWNUT SMALL",
+    "source_ids": [
+      "EXCEL-009"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0010",
+    "product_id": "p010",
+    "name": "ROASTED CASHEWNUT BIG",
+    "source_ids": [
+      "EXCEL-010"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0011",
+    "product_id": "p011",
+    "name": "SALTED CASHEW NUT FRY",
+    "source_ids": [
+      "EXCEL-011"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0012",
+    "product_id": "p012",
+    "name": "SALTED PISTA SMALL",
+    "source_ids": [
+      "EXCEL-012"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0013",
+    "product_id": "p013",
+    "name": "SALTED PISTA BIG",
+    "source_ids": [
+      "EXCEL-013"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0014",
+    "product_id": "p014",
+    "name": "SALTED PISTA EXTRA (AKBARI)",
+    "source_ids": [
+      "EXCEL-014"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0015",
+    "product_id": "p015",
+    "name": "PISTA PLAIN SMALL",
+    "source_ids": [
+      "EXCEL-015"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0016",
+    "product_id": "p016",
+    "name": "PISTA PLAIN BIG",
+    "source_ids": [
+      "EXCEL-016"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0017",
+    "product_id": "p017",
+    "name": "HALF WALNUT BIG",
+    "source_ids": [
+      "EXCEL-017"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0018",
+    "product_id": "p018",
+    "name": "KISMIS AFGHAN",
+    "source_ids": [
+      "EXCEL-018",
+      "PDF-203"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0019",
+    "product_id": "p019",
+    "name": "KISMIS LONG",
+    "source_ids": [
+      "EXCEL-019"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0020",
+    "product_id": "p020",
+    "name": "KISMIS INDIAN",
+    "source_ids": [
+      "EXCEL-020",
+      "PDF-202"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0021",
+    "product_id": "p021",
+    "name": "BLACK SEEDLESS GRAPES BIG",
+    "source_ids": [
+      "EXCEL-021"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0022",
+    "product_id": "p022",
+    "name": "BLACK SEEDLESS GRAPES",
+    "source_ids": [
+      "EXCEL-022"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0023",
+    "product_id": "p023",
+    "name": "BLACK GRAPE WITH SEED",
+    "source_ids": [
+      "EXCEL-023"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0024",
+    "product_id": "p024",
+    "name": "OMAN DATES",
+    "source_ids": [
+      "EXCEL-024"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0025",
+    "product_id": "p025",
+    "name": "OMAN DATES SEEDLESS",
+    "source_ids": [
+      "EXCEL-025"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0026",
+    "product_id": "p026",
+    "name": "KALMI DATES",
+    "source_ids": [
+      "EXCEL-026"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0027",
+    "product_id": "p027",
+    "name": "AJWA DATES",
+    "source_ids": [
+      "EXCEL-027",
+      "EXCEL-045"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0028",
+    "product_id": "p028",
+    "name": "RED DATES WITH SEED 500g",
+    "source_ids": [
+      "EXCEL-028"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0029",
+    "product_id": "p029",
+    "name": "RED DATES SEEDLESS 500g",
+    "source_ids": [
+      "EXCEL-029"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0030",
+    "product_id": "p030",
+    "name": "MEDJOUL DATES 500g",
+    "source_ids": [
+      "EXCEL-030",
+      "EXCEL-046"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0031",
+    "product_id": "p031",
+    "name": "MIX DRYFRUIT WITH DRY DATES",
+    "source_ids": [
+      "EXCEL-031"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0032",
+    "product_id": "p032",
+    "name": "MIX DRYFRUIT WITHOUT DRY DATES",
+    "source_ids": [
+      "EXCEL-032"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0033",
+    "product_id": "p033",
+    "name": "HOT MIX",
+    "source_ids": [
+      "EXCEL-033"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0034",
+    "product_id": "p034",
+    "name": "MILD RE MIX",
+    "source_ids": [
+      "EXCEL-034"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0035",
+    "product_id": "p035",
+    "name": "BROKEN KAJU",
+    "source_ids": [
+      "EXCEL-035"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0036",
+    "product_id": "p036",
+    "name": "DRY DATES (KHAREK)",
+    "source_ids": [
+      "EXCEL-036"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0037",
+    "product_id": "p037",
+    "name": "HAZELNUT",
+    "source_ids": [
+      "EXCEL-037"
+    ],
+    "category": "Premium Nuts",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0038",
+    "product_id": "p038",
+    "name": "MACADAMIA NUT",
+    "source_ids": [
+      "EXCEL-038"
+    ],
+    "category": "Premium Nuts",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0039",
+    "product_id": "p039",
+    "name": "PECAN NUT",
+    "source_ids": [
+      "EXCEL-039"
+    ],
+    "category": "Premium Nuts",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0040",
+    "product_id": "p040",
+    "name": "BRAZIL NUT",
+    "source_ids": [
+      "EXCEL-040"
+    ],
+    "category": "Premium Nuts",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0041",
+    "product_id": "p041",
+    "name": "TIGER NUTS",
+    "source_ids": [
+      "EXCEL-041"
+    ],
+    "category": "Premium Nuts",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0042",
+    "product_id": "p042",
+    "name": "CRANBERRY WHOLE",
+    "source_ids": [
+      "EXCEL-042"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0043",
+    "product_id": "p043",
+    "name": "CRANBERRY SLICE",
+    "source_ids": [
+      "EXCEL-043"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0044",
+    "product_id": "p044",
+    "name": "BLUE BERRY",
+    "source_ids": [
+      "EXCEL-044"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0045",
+    "product_id": "p045",
+    "name": "MAMRO ALMOND S.P",
+    "source_ids": [
+      "EXCEL-047"
+    ],
+    "category": "Premium Nuts",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0046",
+    "product_id": "p046",
+    "name": "MAMRO ALMOND JUMBO",
+    "source_ids": [
+      "EXCEL-048"
+    ],
+    "category": "Premium Nuts",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0047",
+    "product_id": "p047",
+    "name": "ANJEER MEDIUM",
+    "source_ids": [
+      "EXCEL-049"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0048",
+    "product_id": "p048",
+    "name": "ANJEER BEST",
+    "source_ids": [
+      "EXCEL-050"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0049",
+    "product_id": "p049",
+    "name": "ANJEER EXTRA BIG",
+    "source_ids": [
+      "EXCEL-051"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0050",
+    "product_id": "p050",
+    "name": "JARDALU MEDIUM",
+    "source_ids": [
+      "EXCEL-052"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0051",
+    "product_id": "p051",
+    "name": "JARDALU EXTRA",
+    "source_ids": [
+      "EXCEL-053"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0052",
+    "product_id": "p052",
+    "name": "APRICOTS TURKISH",
+    "source_ids": [
+      "EXCEL-054",
+      "PDF-211"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0053",
+    "product_id": "p053",
+    "name": "APRICOTS TURKISH 400g",
+    "source_ids": [
+      "EXCEL-055"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0054",
+    "product_id": "p054",
+    "name": "APRICOTS TURKISH 200g",
+    "source_ids": [
+      "EXCEL-056"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0055",
+    "product_id": "p055",
+    "name": "PRUNES",
+    "source_ids": [
+      "EXCEL-057",
+      "PDF-210"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0056",
+    "product_id": "p056",
+    "name": "IRANI SAFFRON LOOSE1g",
+    "source_ids": [
+      "EXCEL-058"
+    ],
+    "category": "Saffron",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0057",
+    "product_id": "p057",
+    "name": "IRANI SAFFRON BRANDED 1g",
+    "source_ids": [
+      "EXCEL-059"
+    ],
+    "category": "Saffron",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0058",
+    "product_id": "p058",
+    "name": "KASHMIRI SAFFRON 1 g",
+    "source_ids": [
+      "EXCEL-060"
+    ],
+    "category": "Saffron",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0059",
+    "product_id": "p059",
+    "name": "BABY SAFFRON 1g",
+    "source_ids": [
+      "EXCEL-061"
+    ],
+    "category": "Saffron",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0060",
+    "product_id": "p060",
+    "name": "SPANISH SAFFRON 1g",
+    "source_ids": [
+      "EXCEL-062"
+    ],
+    "category": "Saffron",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0061",
+    "product_id": "p061",
+    "name": "MILK MASALA 100g",
+    "source_ids": [
+      "EXCEL-063"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0062",
+    "product_id": "p062",
+    "name": "PUMPKIN SEED",
+    "source_ids": [
+      "EXCEL-064"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0063",
+    "product_id": "p063",
+    "name": "SUNFLOWER SEED",
+    "source_ids": [
+      "EXCEL-065"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0064",
+    "product_id": "p064",
+    "name": "CHIA SEED",
+    "source_ids": [
+      "EXCEL-066"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0065",
+    "product_id": "p065",
+    "name": "WATERMELON SEED",
+    "source_ids": [
+      "EXCEL-067"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0066",
+    "product_id": "p066",
+    "name": "MUSK MELON SEED",
+    "source_ids": [
+      "EXCEL-068"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0067",
+    "product_id": "p067",
+    "name": "CUCUMBER SEED",
+    "source_ids": [
+      "EXCEL-069"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0068",
+    "product_id": "p068",
+    "name": "FLAX SEED",
+    "source_ids": [
+      "EXCEL-070"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0069",
+    "product_id": "p069",
+    "name": "ROASTED FLAX SEED",
+    "source_ids": [
+      "EXCEL-071"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0070",
+    "product_id": "p070",
+    "name": "SESAME SEED",
+    "source_ids": [
+      "EXCEL-072",
+      "PDF-129"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0071",
+    "product_id": "p071",
+    "name": "SESAME SEED BLACK",
+    "source_ids": [
+      "EXCEL-073"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0072",
+    "product_id": "p072",
+    "name": "BLACK PEPPER WHOLE",
+    "source_ids": [
+      "EXCEL-074"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0073",
+    "product_id": "p073",
+    "name": "BLACK ELACHI",
+    "source_ids": [
+      "EXCEL-075"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0074",
+    "product_id": "p074",
+    "name": "BADIYAN",
+    "source_ids": [
+      "EXCEL-076",
+      "PDF-146"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0075",
+    "product_id": "p075",
+    "name": "JAVITRI",
+    "source_ids": [
+      "EXCEL-077",
+      "PDF-147"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0076",
+    "product_id": "p076",
+    "name": "CINNAMON STICK",
+    "source_ids": [
+      "EXCEL-078"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0077",
+    "product_id": "p077",
+    "name": "ROUND CINNAMON STICK",
+    "source_ids": [
+      "EXCEL-079"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0078",
+    "product_id": "p078",
+    "name": "CLOVES",
+    "source_ids": [
+      "EXCEL-080",
+      "PDF-133",
+      "PDF-143"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0079",
+    "product_id": "p079",
+    "name": "SHAHI JEERA",
+    "source_ids": [
+      "EXCEL-081"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0080",
+    "product_id": "p080",
+    "name": "JEERA - 1",
+    "source_ids": [
+      "EXCEL-082"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0081",
+    "product_id": "p081",
+    "name": "MUSTARD SEED BIG",
+    "source_ids": [
+      "EXCEL-083"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0082",
+    "product_id": "p082",
+    "name": "MUSTARD SEED MEDIUM",
+    "source_ids": [
+      "EXCEL-084"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0083",
+    "product_id": "p083",
+    "name": "MUSTARD SEED FINE",
+    "source_ids": [
+      "EXCEL-085"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0084",
+    "product_id": "p084",
+    "name": "JAIFAL",
+    "source_ids": [
+      "EXCEL-086",
+      "EXCEL-095"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0085",
+    "product_id": "p085",
+    "name": "SUNTH WHOLE",
+    "source_ids": [
+      "EXCEL-087"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0086",
+    "product_id": "p086",
+    "name": "WHITE PEPPER WHOLE",
+    "source_ids": [
+      "EXCEL-088"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0087",
+    "product_id": "p087",
+    "name": "GREEN ELACHI SMALL",
+    "source_ids": [
+      "EXCEL-089"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0088",
+    "product_id": "p088",
+    "name": "GREEN ELACHI LARGE",
+    "source_ids": [
+      "EXCEL-090"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0089",
+    "product_id": "p089",
+    "name": "GREEN ELACHI EXTRA",
+    "source_ids": [
+      "EXCEL-091"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0090",
+    "product_id": "p090",
+    "name": "KHUS KHUS",
+    "source_ids": [
+      "EXCEL-092"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0091",
+    "product_id": "p091",
+    "name": "BADI SOAF",
+    "source_ids": [
+      "EXCEL-093"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0092",
+    "product_id": "p092",
+    "name": "LUCKNOWI SOAF",
+    "source_ids": [
+      "EXCEL-094"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0093",
+    "product_id": "p093",
+    "name": "DHANIA WHOLE",
+    "source_ids": [
+      "EXCEL-096"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0094",
+    "product_id": "p094",
+    "name": "CHILLY POWDER",
+    "source_ids": [
+      "EXCEL-097"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0095",
+    "product_id": "p095",
+    "name": "KASHMIRI CHILLY POWDER",
+    "source_ids": [
+      "EXCEL-098"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0096",
+    "product_id": "p096",
+    "name": "KASHMIR KANDELA",
+    "source_ids": [
+      "EXCEL-099"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0097",
+    "product_id": "p097",
+    "name": "REAHAMPATTI CHILLY POWDER",
+    "source_ids": [
+      "EXCEL-100"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0098",
+    "product_id": "p098",
+    "name": "DHANIA POWDER",
+    "source_ids": [
+      "EXCEL-101"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0099",
+    "product_id": "p099",
+    "name": "DHANIA JEERA POWDER",
+    "source_ids": [
+      "EXCEL-102"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0100",
+    "product_id": "p100",
+    "name": "HALDI POWDER",
+    "source_ids": [
+      "EXCEL-103"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0101",
+    "product_id": "p101",
+    "name": "GARAM MASALA",
+    "source_ids": [
+      "EXCEL-104",
+      "PDF-154"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0102",
+    "product_id": "p102",
+    "name": "TEA MASALA",
+    "source_ids": [
+      "EXCEL-105"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0103",
+    "product_id": "p103",
+    "name": "ELACHI POWDER",
+    "source_ids": [
+      "EXCEL-106"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0104",
+    "product_id": "p104",
+    "name": "CINNAMON POWDER (TAJ)",
+    "source_ids": [
+      "EXCEL-107"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0105",
+    "product_id": "p105",
+    "name": "JAIFAL POWDER",
+    "source_ids": [
+      "EXCEL-108"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0106",
+    "product_id": "p106",
+    "name": "LAVANG POWDER",
+    "source_ids": [
+      "EXCEL-109"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0107",
+    "product_id": "p107",
+    "name": "BADI SOAF POWDER",
+    "source_ids": [
+      "EXCEL-110"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0108",
+    "product_id": "p108",
+    "name": "SUNTH POWDER",
+    "source_ids": [
+      "EXCEL-111",
+      "PDF-138",
+      "PDF-192"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0109",
+    "product_id": "p109",
+    "name": "BLACK PEPPER POWDER",
+    "source_ids": [
+      "EXCEL-112"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0110",
+    "product_id": "p110",
+    "name": "MAKHANA 250g",
+    "source_ids": [
+      "EXCEL-113"
+    ],
+    "category": "Other Products",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0111",
+    "product_id": "p111",
+    "name": "MAKHANA BEST 200g",
+    "source_ids": [
+      "EXCEL-114"
+    ],
+    "category": "Other Products",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0112",
+    "product_id": "p112",
+    "name": "Reshampati Khandela",
+    "source_ids": [
+      "PDF-115"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0113",
+    "product_id": "p113",
+    "name": "Kashmiri Khandela Super",
+    "source_ids": [
+      "PDF-116"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0114",
+    "product_id": "p114",
+    "name": "Kashmiri Khandela",
+    "source_ids": [
+      "PDF-117"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0115",
+    "product_id": "p115",
+    "name": "Kashmiri Powder",
+    "source_ids": [
+      "PDF-118"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0116",
+    "product_id": "p116",
+    "name": "Dhana Jeera",
+    "source_ids": [
+      "PDF-119"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0117",
+    "product_id": "p117",
+    "name": "Sugandhi Dhana Jeera",
+    "source_ids": [
+      "PDF-120"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0118",
+    "product_id": "p118",
+    "name": "Haldi/ Turmeric Salem",
+    "source_ids": [
+      "PDF-121"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0119",
+    "product_id": "p119",
+    "name": "Jeera/ Cumin Seeds",
+    "source_ids": [
+      "PDF-122",
+      "PDF-186"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0120",
+    "product_id": "p120",
+    "name": "Whole Corriander Seeds",
+    "source_ids": [
+      "PDF-123"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0121",
+    "product_id": "p121",
+    "name": "Rai/ Mustard seeds",
+    "source_ids": [
+      "PDF-124"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0122",
+    "product_id": "p122",
+    "name": "Baarik Rai (Small)",
+    "source_ids": [
+      "PDF-125"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0123",
+    "product_id": "p123",
+    "name": "Methi/ Fenugreek Seeds",
+    "source_ids": [
+      "PDF-126"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0124",
+    "product_id": "p124",
+    "name": "Ajwain",
+    "source_ids": [
+      "PDF-127"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0125",
+    "product_id": "p125",
+    "name": "Ajwain Extra",
+    "source_ids": [
+      "PDF-128"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0126",
+    "product_id": "p126",
+    "name": "Methi Dal/ Split Fenugreek",
+    "source_ids": [
+      "PDF-130"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0127",
+    "product_id": "p127",
+    "name": "Suva/ Dill Seeds",
+    "source_ids": [
+      "PDF-131"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0128",
+    "product_id": "p128",
+    "name": "Rai Dal/ Split Mustard",
+    "source_ids": [
+      "PDF-132"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0129",
+    "product_id": "p129",
+    "name": "Lonavala Kokum",
+    "source_ids": [
+      "PDF-134"
+    ],
+    "category": "Other Products",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0130",
+    "product_id": "p130",
+    "name": "Hing Powder/ Asafoetida",
+    "source_ids": [
+      "PDF-135"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0131",
+    "product_id": "p131",
+    "name": "Sambhariyo",
+    "source_ids": [
+      "PDF-136"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0132",
+    "product_id": "p132",
+    "name": "Kashmiri Sambhariyo",
+    "source_ids": [
+      "PDF-137"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0133",
+    "product_id": "p133",
+    "name": "Variyali/ Fennel Seeds",
+    "source_ids": [
+      "PDF-139"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0134",
+    "product_id": "p134",
+    "name": "Tej/ Cinnamon",
+    "source_ids": [
+      "PDF-140"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0135",
+    "product_id": "p135",
+    "name": "Elaichi/ Cardamon",
+    "source_ids": [
+      "PDF-141"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0136",
+    "product_id": "p136",
+    "name": "Kala Mari/ Black Pepper",
+    "source_ids": [
+      "PDF-142"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0137",
+    "product_id": "p137",
+    "name": "Dhana Dal",
+    "source_ids": [
+      "PDF-144"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0138",
+    "product_id": "p138",
+    "name": "Roasted Variali",
+    "source_ids": [
+      "PDF-145"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0139",
+    "product_id": "p139",
+    "name": "Tejpatta",
+    "source_ids": [
+      "PDF-148"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0140",
+    "product_id": "p140",
+    "name": "Tamarind",
+    "source_ids": [
+      "PDF-149"
+    ],
+    "category": "Other Products",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0141",
+    "product_id": "p141",
+    "name": "Chilly Flakes 100g",
+    "source_ids": [
+      "PDF-150"
+    ],
+    "category": "Herbs & Seasonings",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0142",
+    "product_id": "p142",
+    "name": "Oregano (100 gm)",
+    "source_ids": [
+      "PDF-151"
+    ],
+    "category": "Herbs & Seasonings",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0143",
+    "product_id": "p143",
+    "name": "Basil (100 gm)",
+    "source_ids": [
+      "PDF-152"
+    ],
+    "category": "Herbs & Seasonings",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0144",
+    "product_id": "p144",
+    "name": "Mix Herbs (100 gm)",
+    "source_ids": [
+      "PDF-153"
+    ],
+    "category": "Herbs & Seasonings",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0145",
+    "product_id": "p145",
+    "name": "Kashmir Chilly Whole",
+    "source_ids": [
+      "PDF-155"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0146",
+    "product_id": "p146",
+    "name": "Bedki Chilly",
+    "source_ids": [
+      "PDF-156",
+      "PDF-190"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0147",
+    "product_id": "p147",
+    "name": "Bor Chilly",
+    "source_ids": [
+      "PDF-157"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0148",
+    "product_id": "p148",
+    "name": "Milk Masala",
+    "source_ids": [
+      "PDF-158"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0149",
+    "product_id": "p149",
+    "name": "Tea Masala (100 gm)",
+    "source_ids": [
+      "PDF-159"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0150",
+    "product_id": "p150",
+    "name": "Loose Chat (100 gm)",
+    "source_ids": [
+      "PDF-160"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0151",
+    "product_id": "p151",
+    "name": "Pav Bhaji Masala (100 gm)",
+    "source_ids": [
+      "PDF-161"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0152",
+    "product_id": "p152",
+    "name": "Garlic Powder (100 gm)",
+    "source_ids": [
+      "PDF-162"
+    ],
+    "category": "Herbs & Seasonings",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0153",
+    "product_id": "p153",
+    "name": "Onion Powder (100 gm)",
+    "source_ids": [
+      "PDF-163"
+    ],
+    "category": "Herbs & Seasonings",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0154",
+    "product_id": "p154",
+    "name": "Pudina Powder (100 gm)",
+    "source_ids": [
+      "PDF-164"
+    ],
+    "category": "Herbs & Seasonings",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0155",
+    "product_id": "p155",
+    "name": "Cheese Pwdr (100 gm)",
+    "source_ids": [
+      "PDF-165"
+    ],
+    "category": "Herbs & Seasonings",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0156",
+    "product_id": "p156",
+    "name": "Tomato Pwdr (100 gm)",
+    "source_ids": [
+      "PDF-166"
+    ],
+    "category": "Herbs & Seasonings",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0157",
+    "product_id": "p157",
+    "name": "Piri Piri (100 gm)",
+    "source_ids": [
+      "PDF-167"
+    ],
+    "category": "Herbs & Seasonings",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0158",
+    "product_id": "p158",
+    "name": "Black Pepper Pwdr (100 gm)",
+    "source_ids": [
+      "PDF-168"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0159",
+    "product_id": "p159",
+    "name": "White Pepper Pwdr (100 gm)",
+    "source_ids": [
+      "PDF-169"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0160",
+    "product_id": "p160",
+    "name": "Biryani Masala (100 gm)",
+    "source_ids": [
+      "PDF-170"
+    ],
+    "category": "Masala Blends",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0161",
+    "product_id": "p161",
+    "name": "Cloves- 100 gms",
+    "source_ids": [
+      "PDF-171"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0162",
+    "product_id": "p162",
+    "name": "Dalchini-100 gms",
+    "source_ids": [
+      "PDF-172"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0163",
+    "product_id": "p163",
+    "name": "Round Dalchini- 100 gm",
+    "source_ids": [
+      "PDF-173"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0164",
+    "product_id": "p164",
+    "name": "Sweet Awla",
+    "source_ids": [
+      "PDF-174"
+    ],
+    "category": "Mukhwas",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0165",
+    "product_id": "p165",
+    "name": "Green Elaichi- 100 gms",
+    "source_ids": [
+      "PDF-175"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0166",
+    "product_id": "p166",
+    "name": "Nag Kesar- 100 gms",
+    "source_ids": [
+      "PDF-176"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0167",
+    "product_id": "p167",
+    "name": "Trifala- 100 gms",
+    "source_ids": [
+      "PDF-177"
+    ],
+    "category": "Other Products",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0168",
+    "product_id": "p168",
+    "name": "Dagad Phool- 100 gms",
+    "source_ids": [
+      "PDF-178"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0169",
+    "product_id": "p169",
+    "name": "Kebab Chini- 100 gms",
+    "source_ids": [
+      "PDF-179"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0170",
+    "product_id": "p170",
+    "name": "Tejpatta- 100 gms",
+    "source_ids": [
+      "PDF-180"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0171",
+    "product_id": "p171",
+    "name": "Badiyan- 100 gms",
+    "source_ids": [
+      "PDF-181"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0172",
+    "product_id": "p172",
+    "name": "Javantri- 100 gms",
+    "source_ids": [
+      "PDF-182"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0173",
+    "product_id": "p173",
+    "name": "Maypatri- 100 gms",
+    "source_ids": [
+      "PDF-183"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0174",
+    "product_id": "p174",
+    "name": "Khada Hing",
+    "source_ids": [
+      "PDF-184"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0175",
+    "product_id": "p175",
+    "name": "Badi Saunf- 100 gms",
+    "source_ids": [
+      "PDF-185"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0176",
+    "product_id": "p176",
+    "name": "Khus Khus- 100 gms",
+    "source_ids": [
+      "PDF-187"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0177",
+    "product_id": "p177",
+    "name": "Dhania",
+    "source_ids": [
+      "PDF-188"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0178",
+    "product_id": "p178",
+    "name": "Kashmiri Chilly",
+    "source_ids": [
+      "PDF-189"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0179",
+    "product_id": "p179",
+    "name": "Guntor",
+    "source_ids": [
+      "PDF-191"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0180",
+    "product_id": "p180",
+    "name": "Piramud Powder",
+    "source_ids": [
+      "PDF-193"
+    ],
+    "category": "Ground Spices",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0181",
+    "product_id": "p181",
+    "name": "Jaifal- 100 gms",
+    "source_ids": [
+      "PDF-194"
+    ],
+    "category": "Whole Spices",
+    "pack_grams": 100,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0182",
+    "product_id": "p182",
+    "name": "Rosted Alsi",
+    "source_ids": [
+      "PDF-195"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0183",
+    "product_id": "p183",
+    "name": "Gulkand 500g",
+    "source_ids": [
+      "PDF-196"
+    ],
+    "category": "Mukhwas",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0184",
+    "product_id": "p184",
+    "name": "Calcutta pan",
+    "source_ids": [
+      "PDF-197"
+    ],
+    "category": "Mukhwas",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0185",
+    "product_id": "p185",
+    "name": "Badam",
+    "source_ids": [
+      "PDF-198"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0186",
+    "product_id": "p186",
+    "name": "Kaju",
+    "source_ids": [
+      "PDF-199"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0187",
+    "product_id": "p187",
+    "name": "Mamro",
+    "source_ids": [
+      "PDF-200"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0188",
+    "product_id": "p188",
+    "name": "Br. Cashew",
+    "source_ids": [
+      "PDF-201"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0189",
+    "product_id": "p189",
+    "name": "Seedless Black Kismis",
+    "source_ids": [
+      "PDF-204"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0190",
+    "product_id": "p190",
+    "name": "Black Kismis",
+    "source_ids": [
+      "PDF-205"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0191",
+    "product_id": "p191",
+    "name": "Half Walnut",
+    "source_ids": [
+      "PDF-206"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0192",
+    "product_id": "p192",
+    "name": "Anjeer",
+    "source_ids": [
+      "PDF-207"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0193",
+    "product_id": "p193",
+    "name": "JARDALOO",
+    "source_ids": [
+      "PDF-208"
+    ],
+    "category": "Dates & Berries",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0194",
+    "product_id": "p194",
+    "name": "Salted Pista",
+    "source_ids": [
+      "PDF-209"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0195",
+    "product_id": "p195",
+    "name": "Seven Seeds",
+    "source_ids": [
+      "PDF-212"
+    ],
+    "category": "Seeds",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0196",
+    "product_id": "p196",
+    "name": "Baroda",
+    "source_ids": [
+      "PDF-213"
+    ],
+    "category": "Mukhwas",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0197",
+    "product_id": "p197",
+    "name": "Pachakk",
+    "source_ids": [
+      "PDF-214"
+    ],
+    "category": "Mukhwas",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0198",
+    "product_id": "p198",
+    "name": "Dalia",
+    "source_ids": [
+      "PDF-215"
+    ],
+    "category": "Other Products",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0199",
+    "product_id": "p199",
+    "name": "Peanut",
+    "source_ids": [
+      "PDF-216"
+    ],
+    "category": "Dry Fruits",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0200",
+    "product_id": "p200",
+    "name": "Sabudana",
+    "source_ids": [
+      "PDF-217"
+    ],
+    "category": "Other Products",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0201",
+    "product_id": "p201",
+    "name": "Gundh",
+    "source_ids": [
+      "PDF-218"
+    ],
+    "category": "Other Products",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0202",
+    "product_id": "p202",
+    "name": "Natural Mukhwas",
+    "source_ids": [
+      "PDF-219"
+    ],
+    "category": "Mukhwas",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  },
+  {
+    "draft_id": "BKM-STG-0203",
+    "product_id": "p203",
+    "name": "Manpasand Mukhwas",
+    "source_ids": [
+      "PDF-220"
+    ],
+    "category": "Mukhwas",
+    "pack_grams": null,
+    "note": "Confirm all units/grades and availability before production"
+  }
+]

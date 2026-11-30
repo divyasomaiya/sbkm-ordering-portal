@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /sbkm
+Disallow: /track-order
+Disallow: /api/

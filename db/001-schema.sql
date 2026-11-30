@@ -1,0 +1,15 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE IF NOT EXISTS categories(name TEXT PRIMARY KEY);
+CREATE TABLE IF NOT EXISTS products(id TEXT PRIMARY KEY,name TEXT NOT NULL,category TEXT NOT NULL REFERENCES categories(name),aliases TEXT NOT NULL DEFAULT '',description TEXT NOT NULL DEFAULT '',image_key TEXT NOT NULL DEFAULT '',active INTEGER NOT NULL DEFAULT 1,version INTEGER NOT NULL DEFAULT 1);
+CREATE TABLE IF NOT EXISTS variants(id TEXT PRIMARY KEY,product_id TEXT NOT NULL REFERENCES products(id),sku TEXT NOT NULL UNIQUE,grade TEXT NOT NULL,pack_label TEXT NOT NULL,pack_grams INTEGER NOT NULL CHECK(pack_grams>0),provisional INTEGER NOT NULL DEFAULT 1,active INTEGER NOT NULL DEFAULT 1,price_paise INTEGER CHECK(price_paise>=0),sale_paise INTEGER CHECK(sale_paise>=0),gst_bps INTEGER CHECK(gst_bps>=0 AND gst_bps<=10000));
+CREATE INDEX IF NOT EXISTS variants_product ON variants(product_id,active);
+CREATE TABLE IF NOT EXISTS staff(id TEXT PRIMARY KEY,login TEXT UNIQUE NOT NULL,password_hash TEXT NOT NULL,salt TEXT NOT NULL,role TEXT NOT NULL CHECK(role IN('owner','orders','catalogue','viewer')),active INTEGER NOT NULL DEFAULT 1);
+CREATE TABLE IF NOT EXISTS sessions(token_hash TEXT PRIMARY KEY,staff_id TEXT NOT NULL REFERENCES staff(id),expires INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS orders(id TEXT PRIMARY KEY,reference TEXT NOT NULL UNIQUE,request_key TEXT NOT NULL UNIQUE,request_hash TEXT NOT NULL,tracking_hash TEXT NOT NULL,customer_name TEXT NOT NULL,phone TEXT NOT NULL,company TEXT NOT NULL DEFAULT '',email TEXT NOT NULL DEFAULT '',gstin TEXT NOT NULL DEFAULT '',buyer_type TEXT NOT NULL,notes TEXT NOT NULL DEFAULT '',status TEXT NOT NULL DEFAULT 'submitted',original_json TEXT NOT NULL,revisions_json TEXT NOT NULL DEFAULT '[]',version INTEGER NOT NULL DEFAULT 1,created_at TEXT NOT NULL,updated_at TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS orders_date ON orders(created_at DESC);
+CREATE INDEX IF NOT EXISTS orders_phone ON orders(phone);
+CREATE TABLE IF NOT EXISTS settings(key TEXT PRIMARY KEY,value TEXT NOT NULL);
+INSERT OR IGNORE INTO settings VALUES('pricing_mode','hidden'),('order_mode','both'),('whatsapp',''),('owner_email',''),('customer_email_enabled','false'),('owner_email_enabled','false'),('ga_id',''),('clarity_id','');
+CREATE TABLE IF NOT EXISTS audit(id TEXT PRIMARY KEY,actor TEXT NOT NULL,action TEXT NOT NULL,target TEXT NOT NULL,created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS notifications(id TEXT PRIMARY KEY,order_id TEXT NOT NULL REFERENCES orders(id),kind TEXT NOT NULL,status TEXT NOT NULL,created_at TEXT NOT NULL,detail TEXT NOT NULL DEFAULT '');
+CREATE TABLE IF NOT EXISTS rate_limits(key TEXT PRIMARY KEY,bucket INTEGER NOT NULL,count INTEGER NOT NULL);

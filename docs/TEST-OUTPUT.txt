@@ -1,0 +1,122 @@
+
+> sbkm-ordering-portal@0.2.1 test
+> node --test
+
+TAP version 13
+# Subtest: Catalogue: 12 categories, 199 parent listings, 707 variants; no public prices
+ok 1 - Catalogue: 12 categories, 199 parent listings, 707 variants; no public prices
+  ---
+  duration_ms: 442.010334
+  type: 'test'
+  ...
+# Subtest: Protected staff API rejects unauthenticated requests
+ok 2 - Protected staff API rejects unauthenticated requests
+  ---
+  duration_ms: 5.579095
+  type: 'test'
+  ...
+# Subtest: Validates mandatory customer details and quantities
+ok 3 - Validates mandatory customer details and quantities
+  ---
+  duration_ms: 19.512537
+  type: 'test'
+  ...
+# Subtest: Stores two distinct cashew grades and packs; duplicate submission returns same order
+ok 4 - Stores two distinct cashew grades and packs; duplicate submission returns same order
+  ---
+  duration_ms: 35.396338
+  type: 'test'
+  ...
+# Subtest: Private tracking rejects invalid token; PDF has valid header and reference
+ok 5 - Private tracking rejects invalid token; PDF has valid header and reference
+  ---
+  duration_ms: 8.742142
+  type: 'test'
+  ...
+# Subtest: Owner login, secure cookie, staff sees exactly one saved order
+ok 6 - Owner login, secure cookie, staff sees exactly one saved order
+  ---
+  duration_ms: 704.329769
+  type: 'test'
+  ...
+# Subtest: Staff creates revision; stale edit rejected; customer accepts; original preserved
+ok 7 - Staff creates revision; stale edit rejected; customer accepts; original preserved
+  ---
+  duration_ms: 11.67397
+  type: 'test'
+  ...
+# Subtest: Price editing protected, hidden backend fields, public setting works
+ok 8 - Price editing protected, hidden backend fields, public setting works
+  ---
+  duration_ms: 48.184613
+  type: 'test'
+  ...
+# Subtest: CSV price updates preview, apply by SKU, reject stale preview and unknown SKU
+ok 9 - CSV price updates preview, apply by SKU, reject stale preview and unknown SKU
+  ---
+  duration_ms: 10.69553
+  type: 'test'
+  ...
+# Subtest: Multiple staff roles; viewer cannot edit or access owner settings
+ok 10 - Multiple staff roles; viewer cannot edit or access owner settings
+  ---
+  duration_ms: 725.607947
+  type: 'test'
+  ...
+# Subtest: Product create + variant create + protected photo upload
+ok 11 - Product create + variant create + protected photo upload
+  ---
+  duration_ms: 13.611194
+  type: 'test'
+  ...
+# Subtest: Public routes serve frontend and assets
+ok 12 - Public routes serve frontend and assets
+  ---
+  duration_ms: 10.708424
+  type: 'test'
+  ...
+# Subtest: Export and logout
+ok 13 - Export and logout
+  ---
+  duration_ms: 16.724628
+  type: 'test'
+  ...
+# Subtest: Revision release: sequential references, guest enrollment, secure cross-device PIN, no unrelated phone history
+ok 14 - Revision release: sequential references, guest enrollment, secure cross-device PIN, no unrelated phone history
+  ---
+  duration_ms: 569.249769
+  type: 'test'
+  ...
+# Subtest: Order search, archive, soft delete, restore, sequential IDs not reused
+ok 15 - Order search, archive, soft delete, restore, sequential IDs not reused
+  ---
+  duration_ms: 20.785172
+  type: 'test'
+  ...
+# Subtest: Four-image gallery limit, cover and removal, product archive/restore/hide
+ok 16 - Four-image gallery limit, cover and removal, product archive/restore/hide
+  ---
+  duration_ms: 192.690228
+  type: 'test'
+  ...
+# Subtest: Full catalogue CSV server preview and apply changes by SKU
+ok 17 - Full catalogue CSV server preview and apply changes by SKU
+  ---
+  duration_ms: 30.700432
+  type: 'test'
+  ...
+# Subtest: Analytics IDs and social settings persist; voice permissions and favicon served
+ok 18 - Analytics IDs and social settings persist; voice permissions and favicon served
+  ---
+  duration_ms: 19.286261
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2998.8787

@@ -1,0 +1,1 @@
+import {defineConfig} from 'vite';import {cpSync} from 'node:fs';export default defineConfig({publicDir:false,build:{outDir:'dist',emptyOutDir:true},plugins:[{name:'sbkm-media',closeBundle(){cpSync('public/media','dist/media',{recursive:true});cpSync('public/robots.txt','dist/robots.txt')}}]});
