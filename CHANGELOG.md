@@ -1,3 +1,12 @@
+# v0.2.2 — 02 December 2026
+- Mobile navigation at top; accessible CSS ticker; centered copyright and expanded footer.
+- 13 customer information pages; business identity fields, private addresses and privacy request workflow.
+- Automatic customer profile and first-order account/session; explicit signup and optional PIN; private cross-device access only.
+- Monthly IST sequence, PO filenames; additive 004 migration retains existing records.
+- 109 product alias expansions; drag-and-drop up to four photos.
+- Versioned scrypt for new hashes, legacy PBKDF2 verification, safe error incident identifiers. Cloud runtime still unverified.
+- 23 passing local tests, responsive fixture checks; Windows cleanup improved; deployment guide and read-only smoke check.
+
 # 0.2.1 — SBKM version 30November 2026 (revision)
 
 - Additive database migration, serial order references by IST calendar year; original IDs preserved.

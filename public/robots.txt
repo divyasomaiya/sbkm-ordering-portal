@@ -1,4 +1,11 @@
 User-agent: *
 Disallow: /sbkm
 Disallow: /track-order
+Disallow: /my-orders
+Disallow: /my-account
+Disallow: /addresses
+Disallow: /delete-account
+Disallow: /checkout
+Disallow: /confirmation
+Disallow: /login
 Disallow: /api/

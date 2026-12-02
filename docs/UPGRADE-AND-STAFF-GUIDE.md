@@ -1,3 +1,5 @@
+# Historical v0.2.1 guide — December 2 instructions supersede conflicting details. See UPGRADE-02DEC2026.md and IMAGE-UPLOAD.md.
+
 # SBKM v0.2.1 — upgrade, settings and staff manual
 
 ## Windows: preserve your existing local data

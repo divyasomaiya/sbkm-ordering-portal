@@ -1,0 +1,10 @@
+# Product photographs — SBKM v0.2.2
+
+Go to the LIVE website `/sbkm` and sign in as Owner or Catalogue staff. Open Catalogue, search product name or SKU, select Edit. For a new product, save its details first. Under Product photos, drag JPEG/PNG/WebP from File Explorer into the dashed upload area, or tap/click the file picker. On iPhone/iPad use Photos or Files from the picker. HEIC/HEIF should be converted to JPEG or PNG first. Do not upload customer or confidential documents into product photos.
+
+- Up to 4 photos per product (1 cover + 3 optional). Existing photos count toward the limit. Select multiple files only if they fit available slots.
+- Ideal: 1000 x 1000 px square, consistent background; 640 x 640 accepted. Keep important product details inside frame. Crop before upload if necessary. Source image may be larger; browser attempts resizing to max 1000 px, WebP compression at quality 0.82 (browser may return another accepted image format). Actual resulting file must be below 2 MB. Aim for 100–250 KB.
+- Upload completes individually. Editor stays open and reloads latest product information. If upload fails partway, already successful photos may remain; check the gallery before retrying.
+- Set cover for primary image; remove unwanted image. Customer product card opens gallery with navigation. R2 stores processed bytes; D1 stores object keys. Removing a photo from a product may leave the underlying storage object for safe retention; manage cleanup/backups separately.
+- Online changes are visible on other devices after reload. Localhost uploads are independent, stored in local .local/media, NOT in R2. Always upload to live staff panel to update the live catalogue. No GitHub push/deploy is needed for product photo or product edits.
+- The 60 supplied photographs still need identification and SKU mapping; no automatic bulk matching or fake product photos are included. Use data/photo-mapping-template.csv to record intended mappings, then upload to corresponding products. Category illustrations remain placeholders. Do not misrepresent brands, grades or packaging.

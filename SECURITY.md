@@ -1,3 +1,7 @@
+# December update security notes
+
+Use private demo access. Mobile number is an identifier, not authentication: first-order device session only links that order; future unauthenticated orders with the same number are not automatically disclosed. An unverified number could be mistyped or reserved; verified recovery workflow is still required before public launch. New credentials use versioned scrypt; legacy PBKDF2 remains unchanged. Do not reduce KDF strength or rotate APP_SECRET to fix deployment errors. Review privacy-request handling and consent before production.
+
 # Security and data boundaries
 
 This is a development demo, not a production security release. Bind local server to loopback; do not tunnel the legacy local preview. Use modern audited dependencies, HTTPS, least privilege, MFA/Cloudflare Access, anti-bot protection and rate limits on live deployment. Protect all /api/staff endpoints; custom /sbkm is only an additional precaution. Secure tracking uses per-order high-entropy private tokens, not mobile-number-only authentication. Do not share tracking codes or store them on shared devices. Never commit .local, real database exports, provider credentials, customer documents or source accounting data. Review all authorization, upload limits, XSS/CSRF/session handling, D1 and R2 bindings and privacy before launch. Existing accounting software is unchanged. Sensitive records must never be captured in analytics. Any actual use is subject to client approval and relevant legal requirements.

@@ -1,8 +1,12 @@
-# SBKM version 30November 2026
-**Technical version 0.2.1 — working local development demo, not a production release**
+# SBKM version 02December 2026
+**Technical version 0.2.2 — working local development demo, not a production release**
 
 Shah Bhavanji Kunvarji & Co. / B.K. Masala & Dry Fruits, Crawford Market, Mumbai.
 A price-on-request catalogue and order-request portal, with a real database-backed staff workspace. Existing accounting software remains separate. Nothing in this demo is a tax invoice.
+
+## Existing live deployment? Read this first
+
+**[Upgrade guide — 02 December](docs/UPGRADE-02DEC2026.md)** is authoritative for upgrading your existing Cloudflare demo. Apply only `db/004-december-update.sql` after a verified export. Do not reseed. [Image upload](docs/IMAGE-UPLOAD.md), [developer brief](docs/DEVELOPER-BRIEF-02DEC.md), [policy review](docs/POLICY-REVIEW.md), [test results](docs/TEST-RESULTS.md). The sections below describe the original local preview; the December upgrade guide supersedes older instructions.
 
 ## START HERE (Windows, no npm install required)
 
