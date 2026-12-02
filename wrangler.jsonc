@@ -1,0 +1,44 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sbkm-demo",
+  "main": "server/worker.mjs",
+  "compatibility_date": "2026-11-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "keep_vars": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/api/*",
+      "/media/*",
+      "/sbkm",
+      "/sbkm/*",
+      "/track-order",
+      "/my-orders",
+      "/login",
+      "/checkout",
+      "/confirmation",
+      "/my-account",
+      "/addresses",
+      "/delete-account"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sbkm-demo",
+      "database_id": "29217594-7e18-48fb-9b00-3cbe365153a6"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "sbkm-demo"
+    }
+  ],
+  "vars": {
+    "PUBLIC_ORIGIN": "https://sbkm-demo.yapxyz19.workers.dev"
+  }
+}
