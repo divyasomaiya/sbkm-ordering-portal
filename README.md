@@ -48,3 +48,11 @@ Read `docs/UPGRADE-AND-STAFF-GUIDE.md` first. Stop both servers, back up the old
 18 real HTTP integration tests passed, ; the encrypted backup/restore utility is retained from v0.2. The browser test environment blocked localhost navigation by administrator policy, so visual and interactive browser QA must be completed on your PC. Cloudflare deployment, full browser compatibility, free-tier CPU budget, provider email delivery and 100/500 orders/day load testing are NOT verified. Production requires separate security, privacy, data validation, performance and dependency audits. Do not claim production readiness to the client.
 
 To run the backend tests: `npm test` (no package install needed, tests use temporary isolated database). See `docs/TEST-RESULTS.md`.
+## Cloud Deployment
+
+- Release: SBKM v0.2.2 - 02 December 2026
+- Hosting: Cloudflare Workers
+- Source control: GitHub
+- Deployment workflow: Cloudflare Workers Builds
+- Database: Cloudflare D1
+- Media storage: Cloudflare R2
